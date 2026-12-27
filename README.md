@@ -1,19 +1,23 @@
-# sines05
+![sines05 — Applied AI Engineer](assets/hero.svg)
 
-Applied AI Engineer · Document AI, agent evaluation and quantitative research
+I build systems that extract information from documents and tools for testing quantitative signals. In both, I’m interested in the cases where the output looks right but fails a closer check.
 
 ## Experience
 
-**VinSmart Future · Applied AI Engineer**  
-I work on document processing pipelines, from investigating OCR errors to building APIs that track processing jobs. I also run load tests to understand how concurrency affects throughput and latency.
+| Team | Work |
+| :--- | :--- |
+| **VinSmart Future** <br> Applied AI Engineer | Investigate OCR errors, build APIs for document processing, and measure how latency and throughput change under load. |
+| **WorldQuant BRAIN** <br> Research Consultant | Research equity signals, validate expressions before simulation, and compare candidates for overlapping exposures. |
+| **VinSmart Future** <br> AI Engineer Intern | Turned recurring coding workflows into reusable agent skills and evaluated them on held-out examples. |
+| **Viettel Digital Talent** <br> Cloud Trainee | Worked with OpenStack and Kubernetes for infrastructure provisioning and deployment. |
+| **AI-CloudNetX Lab** <br> Research Assistant | Set up cloud experiments on AWS EC2 and presented research on AI and networking. |
 
-Previously, as an AI engineering intern, I worked on turning recurring coding-agent workflows into reusable skills and testing them on held-out examples.
+## Selected work
 
-**WorldQuant BRAIN · Research Consultant, part-time**  
-I research quantitative signals and build tools to check candidate expressions, run simulations, and compare signal behavior.
+**[Cowork Skill Factory](https://github.com/sines05/cowork-skill-gen)** · TypeScript  
+Splits coding sessions into tasks and compares multiple model judgments to identify workflows worth reusing.
 
-**Viettel Digital Talent · Cloud Trainee**  
-I trained in cloud infrastructure and deployment with OpenStack and Kubernetes.
+**[InfraPilot](https://github.com/sines05/infrapilot-ai-aws)** · Python  
+Connects natural language requests to AWS operations through Boto3 adapters for VPC, EC2, and S3.
 
-**AI-CloudNetX Lab, VNU-UET · Research Assistant**  
-I set up experimental cloud environments on AWS and presented research on AI and networking.
+<sub>Palette: [Catppuccin Mocha](https://github.com/catppuccin/palette) · [MIT](assets/LICENSE-theme.txt)</sub>

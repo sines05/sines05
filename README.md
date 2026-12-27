@@ -1,6 +1,6 @@
-# Nguyễn Quế Sơn
+# sines05
 
-Applied AI engineer in Hanoi, Vietnam. I work on document processing and quantitative research. I’m interested in how to evaluate AI systems when a plausible output can still be wrong.
+Applied AI Engineer · Document AI, agent evaluation and quantitative research
 
 ## Experience
 
@@ -17,8 +17,3 @@ I trained in cloud infrastructure and deployment with OpenStack and Kubernetes.
 
 **AI-CloudNetX Lab, VNU-UET · Research Assistant**  
 I set up experimental cloud environments on AWS and presented research on AI and networking.
-
-## Education
-
-- **VNU University of Engineering and Technology** — Computer Networks and Data Communications, undergraduate
-- **VinUniversity** — Applied AI Program, 2026

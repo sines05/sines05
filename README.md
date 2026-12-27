@@ -1,10 +1,24 @@
 # Nguyễn Quế Sơn
 
-Applied AI engineer studying Computer Networks and Data Communications at VNU University of Engineering and Technology.
+Applied AI engineer in Hanoi, Vietnam. I work on document processing and quantitative research. I’m interested in how to evaluate AI systems when a plausible output can still be wrong.
 
-I’m interested in how people can check the work of coding agents and how distributed systems behave under load.
+## Experience
 
-## Selected projects
+**VinSmart Future · Applied AI Engineer**  
+I work on document processing pipelines, from investigating OCR errors to building APIs that track processing jobs. I also run load tests to understand how concurrency affects throughput and latency.
 
-- [Indraloom](https://github.com/sines05/Indraloom) · A local-first runtime for developers and coding agents. It tracks work across sessions and makes task decisions and evidence available for review.
-- [TicketRush](https://github.com/sines05/TicketRush) · An event booking system for flash sales. It uses a Redis queue to manage traffic spikes, WebSockets for live seat updates, and database locks to prevent double bookings.
+Previously, as an AI engineering intern, I worked on turning recurring coding-agent workflows into reusable skills and testing them on held-out examples.
+
+**WorldQuant BRAIN · Research Consultant, part-time**  
+I research quantitative signals and build tools to check candidate expressions, run simulations, and compare signal behavior.
+
+**Viettel Digital Talent · Cloud Trainee**  
+I trained in cloud infrastructure and deployment with OpenStack and Kubernetes.
+
+**AI-CloudNetX Lab, VNU-UET · Research Assistant**  
+I set up experimental cloud environments on AWS and presented research on AI and networking.
+
+## Education
+
+- **VNU University of Engineering and Technology** — Computer Networks and Data Communications, undergraduate
+- **VinUniversity** — Applied AI Program, 2026

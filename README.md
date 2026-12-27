@@ -1,23 +1,22 @@
-![sines05 — Applied AI Engineer](assets/hero.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/summit-dark.png">
+  <img src="assets/summit-light.png" width="100%" alt="sines05 — Applied AI Engineer">
+</picture>
 
-I build systems that extract information from documents and tools for testing quantitative signals. In both, I’m interested in the cases where the output looks right but fails a closer check.
+I build production AI systems and research quantitative signals. My focus is on evaluation: how to tell whether a better model score translates into a better decision.
 
-## Experience
+## Current work
 
-| Team | Work |
-| :--- | :--- |
-| **VinSmart Future** <br> Applied AI Engineer | Investigate OCR errors, build APIs for document processing, and measure how latency and throughput change under load. |
-| **WorldQuant BRAIN** <br> Research Consultant | Research equity signals, validate expressions before simulation, and compare candidates for overlapping exposures. |
-| **VinSmart Future** <br> AI Engineer Intern | Turned recurring coding workflows into reusable agent skills and evaluated them on held-out examples. |
-| **Viettel Digital Talent** <br> Cloud Trainee | Worked with OpenStack and Kubernetes for infrastructure provisioning and deployment. |
-| **AI-CloudNetX Lab** <br> Research Assistant | Set up cloud experiments on AWS EC2 and presented research on AI and networking. |
+### VinSmart Future · Applied AI Engineer
 
-## Selected work
+I build document processing pipelines that combine OCR and language models. I compare models on accuracy, latency, and cost, then trace extraction errors back to individual fields. On the systems side, I build workflow APIs, test services under load, and manage deployments and monitoring.
 
-**[Cowork Skill Factory](https://github.com/sines05/cowork-skill-gen)** · TypeScript  
-Splits coding sessions into tasks and compares multiple model judgments to identify workflows worth reusing.
+### WorldQuant BRAIN · Research Consultant
 
-**[InfraPilot](https://github.com/sines05/infrapilot-ai-aws)** · Python  
-Connects natural language requests to AWS operations through Boto3 adapters for VPC, EC2, and S3.
+I research equity signals and build tools for large-scale backtesting. My research pipeline uses a knowledge graph to find relevant data, validates candidate expressions, and uses a LightGBM model to prioritize simulations. I check how much each signal adds beyond existing factors.
 
-<sub>Palette: [Catppuccin Mocha](https://github.com/catppuccin/palette) · [MIT](assets/LICENSE-theme.txt)</sub>
+## Earlier work
+
+- **VinSmart Future** · Built [Cowork Skill Factory](https://github.com/sines05/cowork-skill-gen) to turn recurring coding tasks into reusable agent skills and evaluate them on held-out examples.
+- **Viettel Digital Talent** · Selected for the Cloud Track, working with OpenStack, Kubernetes, and deployment automation.
+- **AI-CloudNetX Lab** · Set up experimental cloud environments on AWS and presented research on networking and AI.
